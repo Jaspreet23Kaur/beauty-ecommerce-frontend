@@ -30,4 +30,5 @@ This project demonstrates a clean, professional UI for a shopping platform, incl
 
 ---
 
-## 📂 Project Structure
+
+
